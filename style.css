@@ -1,0 +1,96 @@
+* {margin: 0; padding: 0}
+
+body {
+    font-family: sans-serif;
+}
+
+#realText {
+    text-decoration: underline;
+    color: red;
+}
+
+#topHead {
+    margin-top: 10px;
+    width: 100%;
+    text-align: center;
+    background-color: rgba(255,0,0,.4);
+}
+
+.cardName {
+    display: inline-block;
+    color: white;
+    background-color: rgba(255,0,0,.3);
+    padding: 5px;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1;
+    text-align: left;
+    vertical-align: baseline;
+    border-radius: 5px;
+    margin-bottom: 5px;
+}
+
+#peoplecards {
+    text-align: left;
+    margin: auto;
+    width: calc(100% - 20px);
+    height: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    row-gap: 5px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    border: 2px solid ;
+    border-radius: 10px;
+    border-color: rgb(215, 223, 227);
+    width: 360px;
+    overflow: hidden;
+    margin-left: 5px;
+    margin-right: 5px;
+}
+
+.card img {
+    width: 372px;
+    height: 248px;
+}
+
+#cardBody {
+    width: 332px;
+    background-color: black;
+    padding: 20px;
+}
+
+.card-title {
+    font-weight: 700;
+    font-size: 1.40625rem;
+    color: whitesmoke;
+    text-decoration: underline;
+    line-height: 1.2;
+    word-wrap: break-word;
+    text-align: left;
+    margin-bottom: 12px;
+}
+
+.card-footer {
+    padding: 12px 20px 12px 20px;
+    background-color: rgba(20, 20, 20);
+    width: 332px;
+    height: 36.5px;
+}
+
+.accessButton {
+    vertical-align: middle;
+    background-color: rgba(255, 0, 0, .4);
+    color: white;
+    padding: 10px;
+    border-radius: 12px;
+    text-decoration: underline;
+    border-width: 1px;
+    border-top: rgb(215, 223, 227);
+    width: 74.35px;
+    height: 36.5px;
+    float: right;
+}
